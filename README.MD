@@ -4,7 +4,7 @@
 
 ### Software Engineer · Cybersecurity · Systems Programming · AI
 
-<img src="https://skillicons.dev/icons?i=cpp,py,ts,react,nodejs,flask,graphql,postgres,redis,linux,git,vercel&perline=12" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=cpp,py,ts,react,nodejs,graphql,postgres,redis,linux,git,vercel&perline=11" alt="Tech Stack Icons" />
 
 </div>
 
@@ -20,39 +20,30 @@ I am a software engineer focused on building secure, efficient, and scalable sys
 
 <div align="center">
 
-**Languages**
+**Languages** — C++ for systems · Python for AI & automation · TypeScript for web apps
 
 <img src="https://skillicons.dev/icons?i=cpp,py,ts" alt="Languages" />
 
-**Frontend & Backend**
+**Frontend & Backend** — React for UI · Node.js for APIs · GraphQL for data
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask,graphql" alt="Frontend and Backend" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,graphql" alt="Frontend and Backend" />
 
-**Database, Cache & Deployment**
+**Database & Deployment** — PostgreSQL for data · Redis for cache · Vercel for hosting
 
-<img src="https://skillicons.dev/icons?i=postgres,redis,vercel" alt="Database Cache Deployment" />
+<img src="https://skillicons.dev/icons?i=postgres,redis,vercel" alt="Database and Deployment" />
 
 ![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6600?style=for-the-badge&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white)
 
-**Tools & OS**
+DBMS for schema design · Streamlit for AI apps · ChromaDB for vectors · HuggingFace for models
+
+**Tools & OS** — Linux for systems · Git for version control
 
 <img src="https://skillicons.dev/icons?i=linux,git" alt="Tools and OS" />
 
 </div>
-
-### 💡 Skills & Tools Defined
-
-- **C++:** Systems programming, memory management, high-performance computing, and object-oriented design.
-- **Python:** Backend service development, automation scripting, and AI/RAG system engineering.
-- **TypeScript:** Type-safe full-stack application development and maintainable API architectures.
-- **React:** Responsive, component-based user interfaces and state-driven frontend applications.
-- **Flask:** Lightweight web microservices, routing, and RESTful API development.
-- **DBMS:** Relational schema design, normalization (3NF), data integrity, ACID compliance, and query optimization.
-- **Linux:** Operating system fundamentals, shell scripting, process management, and server administration.
-- **Git:** Version control, collaborative branching workflows, and repository management.
 
 ---
 
