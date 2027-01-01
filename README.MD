@@ -46,11 +46,11 @@ I am a software engineer focused on building secure, efficient, and scalable sys
 - **Tech Stack:** ![System Design](https://img.shields.io/badge/System_Design-007ACC?style=flat&logo=diagramsdotnet&logoColor=white) ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-FF6F00?style=flat) ![Architecture](https://img.shields.io/badge/Architecture-2ea44f?style=flat) ![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=flat&logo=database&logoColor=white)
 - **Outcome:** A modular, production-focused engineering blueprint for understanding distributed system patterns and acing system design interviews.
 
-### 3. [FileShare](https://github.com/Sujalkathait/filesender) | [Live Demo](https://filesender-coral.vercel.app/)
-- **Problem:** Transferring files securely across the web without exposing them to intermediate servers or relying on third-party cloud storage.
-- **Approach:** Built a zero-knowledge encrypted file transfer system. Files are encrypted client-side in the browser before transmission, utilizing a stream-and-batch processing pipeline for up to 20 files per transfer.
-- **Tech Stack:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Web Crypto API](https://img.shields.io/badge/Web_Crypto_API-4CAF50?style=flat) ![WebRTC](https://img.shields.io/badge/WebRTC-FF5722?style=flat&logo=webrtc&logoColor=white)
-- **Outcome:** A privacy-first, ephemeral file-sharing platform where decryption keys and plaintext files never touch the server disk or memory, complete with a self-destruct mechanism.
+### 3. [Shortly](https://github.com/Sujalkathait/shortly) | [Live Demo](https://get-shortly.vercel.app/)
+- **Problem:** Long URLs are hard to share and give no visibility into who clicks them, from where, or how often.
+- **Approach:** Built a full-stack URL shortener with random codes and custom aliases, real-time click analytics, and Redis-cached redirects for fast resolution. Decoupled architecture: React frontend on Vercel, modular Node.js REST API (SOLID principles) on Render, with scrypt + SHA-256 auth and HMAC-signed webhooks.
+- **Tech Stack:** ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+- **Outcome:** A production-deployed Bitly-style link shortener with live analytics, turning long links into clean, trackable short URLs.
 
 ### 4. [DocMind RAG](https://github.com/Sujalkathait/docmind-RaG)
 - **Problem:** Students need a private, offline, and cost-free way to query their lecture slides and handwritten notes without dealing with hallucinations from general LLMs.
