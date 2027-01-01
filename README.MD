@@ -6,6 +6,12 @@
 
 <img src="https://skillicons.dev/icons?i=cpp,py,ts,react,nodejs,graphql,postgres,redis,linux,git,vercel&perline=11" alt="Tech Stack Icons" />
 
+<p align="center">
+  <a href="https://getopenpass.dev/@Sujalkathait/badges?badge=merged"><img src="https://getopenpass.dev/badge/Sujalkathait/merged.svg" alt="5 PRs merged" width="180"></a>
+  <a href="https://getopenpass.dev/@Sujalkathait/badges?badge=projects"><img src="https://getopenpass.dev/badge/Sujalkathait/projects.svg" alt="5 projects" width="180"></a>
+  <a href="https://getopenpass.dev/@Sujalkathait/badges?badge=landmark"><img src="https://getopenpass.dev/badge/Sujalkathait/landmark.svg" alt="4.6k stars in gptme" width="180"></a>
+</p>
+
 </div>
 
 I am a software engineer focused on building secure, efficient, and scalable systems. My passion lies at the intersection of low-level systems programming, cybersecurity, and artificial intelligence. I enjoy breaking down complex problems into clean, modular, and production-quality architectures, while valuing clear communication, analytical problem-solving, and adaptability.
