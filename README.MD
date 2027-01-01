@@ -66,6 +66,18 @@ I am a software engineer focused on building secure, efficient, and scalable sys
 
 ---
 
+## 🤝 Open Source Contributions
+
+### ✅ Merged Pull Requests (5)
+
+- [gptme/gptme #7580](https://github.com/gptme/gptme/pull/7580) — Python
+- [Arxana04/Morphora #142](https://github.com/Arxana04/Morphora/pull/142) — TypeScript
+- [moaedsamer/repopulse #138](https://github.com/moaedsamer/repopulse/pull/138) — Python
+- [sjsreehari/zerra #109](https://github.com/sjsreehari/zerra/pull/109) — TypeScript
+- [its-harsh-here/dslab #41](https://github.com/its-harsh-here/dslab/pull/41) — TypeScript
+
+---
+
 ## 📊 GitHub Activity
 
 <div align="center">
