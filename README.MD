@@ -85,11 +85,30 @@ DBMS for schema design · Streamlit for AI apps · ChromaDB for vectors · Huggi
 
 ### ✅ Merged Pull Requests (5)
 
-- [gptme/gptme #7580](https://github.com/gptme/gptme/pull/7580) — Python
-- [Arxana04/Morphora #142](https://github.com/Arxana04/Morphora/pull/142) — TypeScript
-- [moaedsamer/repopulse #138](https://github.com/moaedsamer/repopulse/pull/138) — Python
-- [sjsreehari/zerra #109](https://github.com/sjsreehari/zerra/pull/109) — TypeScript
-- [its-harsh-here/dslab #41](https://github.com/its-harsh-here/dslab/pull/41) — TypeScript
+#### [gptme/gptme #7580](https://github.com/gptme/gptme/pull/7580) — Python
+- **Problem:** Writing `enabled = "false"` in config was read as true, so the feature stayed on.
+- **Fix:** Added validation so boolean settings accept only real `true` or `false` values.
+- **Result:** Wrong config now shows a clear error instead of silently doing the opposite.
+
+#### [Arxana04/Morphora #142](https://github.com/Arxana04/Morphora/pull/142) — TypeScript
+- **Problem:** The Import "Choose File" button worked only with a mouse, and picking the same file twice did nothing.
+- **Fix:** Made it a real keyboard-friendly button and cleared the file input after every pick.
+- **Result:** Users can import files with keyboard only, and re-picking the same file works.
+
+#### [moaedsamer/repopulse #138](https://github.com/moaedsamer/repopulse/pull/138) — Python
+- **Problem:** The secret scanner could not detect hardcoded Anthropic API keys in code.
+- **Fix:** Added a detection pattern for Anthropic keys, with masking like other secrets.
+- **Result:** Leaked Anthropic keys are now found and hidden in scan reports.
+
+#### [sjsreehari/zerra #109](https://github.com/sjsreehari/zerra/pull/109) — TypeScript
+- **Problem:** The website had no tests, so bugs could pass CI with only lint and build checks.
+- **Fix:** Added Vitest with 21 tests for formatting and API helper functions.
+- **Result:** CI now runs website tests on every change, catching bugs early.
+
+#### [its-harsh-here/dslab #41](https://github.com/its-harsh-here/dslab/pull/41) — TypeScript
+- **Problem:** An import test failed randomly because it checked the tree before the file finished loading.
+- **Fix:** Made the test wait until the import appears in history before checking.
+- **Result:** The flaky test is now stable and CI results can be trusted.
 
 ---
 
